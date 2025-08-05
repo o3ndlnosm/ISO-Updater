@@ -174,6 +174,40 @@ console.log('找到的 asar 檔案:', asarFiles);
 
 4. **權限**: 確保有權限讀寫臨時目錄和目標檔案
 
+5. **中文目錄名稱支援**:
+   - macOS/Linux 上的 ISO 創建工具（mkisofs, xorriso）對長中文目錄名稱支援有限
+   - 建議在 Windows 環境中使用本工具以獲得最佳的中文字符支援
+   - Windows 上可使用 ImgBurn、CDImage 等工具進行 ISO 創建
+
+## 已知問題
+
+### 中文長目錄名稱截斷問題
+
+**問題描述**: 在 macOS/Linux 環境中，包含長中文目錄名稱的 ISO 檔案在重新打包時可能被截斷。
+
+**原因**: ISO 9660 格式的字符長度限制和 Unix 工具的 Unicode 處理差異。
+
+**解決方案**:
+1. **推薦**: 在 Windows 環境中運行本工具
+2. 使用 Windows 原生 ISO 創建工具（如 ImgBurn）
+3. 考慮使用 UDF 格式（如果目標系統支援）
+
+**Windows 環境設置**:
+```bash
+# 1. 克隆項目到 Windows
+git clone <repository-url>
+cd ISO-Updater
+
+# 2. 安裝 Node.js 和依賴
+npm install
+
+# 3. 安裝 7-Zip 到 Windows
+# 下載並安裝: https://www.7-zip.org/
+
+# 4. 運行工具
+node src/index.js update -u <ISO_URL> -a <ASAR_PATH>
+```
+
 ## 錯誤處理
 
 工具包含完整的錯誤處理和驗證：
