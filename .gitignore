@@ -1,0 +1,31 @@
+# 環境變數檔案
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 臨時檔案
+temp/
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# 基底檔案
+base-asar/
+
+# 輸出檔案
+extracted-asar/
+
+# ISO 檔案
+*.iso

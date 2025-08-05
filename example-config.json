@@ -1,0 +1,16 @@
+{
+  "isoUrl": "https://example.com/path/to/your.iso",
+  "newAsarPath": "./path/to/new-app.asar",
+  "targetAsarPath": "resources/app.asar",
+  "uploadConfig": {
+    "url": "https://example.com/upload/endpoint",
+    "method": "PUT",
+    "headers": {
+      "Authorization": "Bearer your-token-here",
+      "Content-Type": "application/octet-stream"
+    }
+  },
+  "outputIsoName": "modified.iso",
+  "tempDir": "./temp",
+  "keepTempFiles": false
+}

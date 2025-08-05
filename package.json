@@ -1,0 +1,35 @@
+{
+  "name": "iso-updater",
+  "version": "1.0.0",
+  "description": "Tool for downloading ISO files, replacing asar files, and re-uploading",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/lib-storage": "^3.600.0",
+    "@electron/asar": "^3.2.0",
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.0",
+    "fs-extra": "^11.2.0",
+    "node-7z": "^3.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0"
+  },
+  "keywords": [
+    "iso",
+    "asar",
+    "file-replacement",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
